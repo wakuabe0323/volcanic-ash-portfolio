@@ -1,0 +1,30 @@
+case_name: t3_blob
+duration_s: 6
+output_interval_s: 1
+domain:
+  source: box
+  nx: 100
+  ny: 1
+  nz: 100
+  dx_m: 1
+  dy_m: 1
+  dz_m: 1
+wind:
+  mode: uniform
+  u_ms: 1
+particles:
+  diameters_um: [125]
+  settling: fixed
+  fixed_speeds_ms: [0.5]
+diffusion:
+  K_h: 0.5
+  K_v: 0.5
+boundary:
+  top_flux_kgm2s: 0
+  lateral: periodic
+initial: gaussian
+initial_gaussian:
+  center_m: [35, 0.5, 65]
+  sigma_m: [4, 1, 4]
+  amplitude_kgm3: 1
+advection_scheme: muscl_vanleer

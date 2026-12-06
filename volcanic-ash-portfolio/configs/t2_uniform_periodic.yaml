@@ -1,0 +1,20 @@
+case_name: t2_uniform_periodic
+duration_s: 900
+output_interval_s: 30
+dt_max_s: 10
+domain:
+  source: box
+  nx: 4
+  ny: 2
+  nz: 60
+wind:
+  mode: uniform
+  u_ms: 4
+  v_ms: 0
+diffusion:
+  K_h: 0
+  K_v: 0
+boundary:
+  top_flux_kgm2s: 1
+  lateral: periodic
+advection_scheme: upwind1

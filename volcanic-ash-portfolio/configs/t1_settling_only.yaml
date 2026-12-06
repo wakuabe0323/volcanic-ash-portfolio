@@ -1,0 +1,22 @@
+case_name: t1_settling_only
+duration_s: 900
+output_interval_s: 30
+dt_max_s: 10
+domain:
+  source: box
+  nx: 1
+  ny: 1
+  nz: 60
+  dx_m: 5
+  dy_m: 5
+  dz_m: 5
+wind:
+  mode: zero
+diffusion:
+  K_h: 0
+  K_v: 0
+boundary:
+  top_flux_kgm2s: 1
+  lateral: periodic
+initial: zero
+advection_scheme: upwind1

@@ -1,0 +1,4 @@
+外部データを使用する場合（人工建物のデモには不要）
+
+MSSGのGrADS形式のCTL/GRDをdata/mssg/grads/に、建物入力EleTopoZ_.txtをdata/buildings/に配置する。設定ファイルのwind.grads_dirとdomain.buildings_fileからパスを変更できる。
+外部データを用いた計算は設定の調整とCPUバッチ実行が必要。入力データの使用・配布権限を確認すること。
